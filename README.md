@@ -41,7 +41,7 @@ The companion has three distinct behavioral modes:
 |------|---------|----------|
 | **Follow** | Default / `Tab` key | Moves toward player using direct translation |
 | **Pathfind** | Left mouse click | Runs A* to clicked world position, executes path |
-| **Land** | `Left Ctrl` | Toggles gravity — companion drops and interacts with physics |
+| **Land** | `Left Ctrl` | Toggles gravity companion drops and interacts with physics |
 
 ### Real-Time Grid Obstacle Detection
 The grid is populated at scene start by scanning every cell with
